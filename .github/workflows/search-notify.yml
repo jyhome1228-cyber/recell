@@ -1,0 +1,15 @@
+name: Verify public SEO and notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', '**/*.html', 'robots.txt', 'sitemap.xml', 'llms.txt', '.github/workflows/search-notify.yml', 'tools/search_notify.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify deployed public content and submit changed URLs
+        run: python3 tools/search_notify.py

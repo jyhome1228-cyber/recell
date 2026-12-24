@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://recelleclore.co.kr/</loc></url>
-<url><loc>https://recelleclore.co.kr/about/</loc></url>
-<url><loc>https://recelleclore.co.kr/b2b-supply/</loc></url>
-<url><loc>https://recelleclore.co.kr/best/</loc></url>
-<url><loc>https://recelleclore.co.kr/contact/</loc></url>
-<url><loc>https://recelleclore.co.kr/faq/</loc></url>
-<url><loc>https://recelleclore.co.kr/group-buy/</loc></url>
-<url><loc>https://recelleclore.co.kr/lab/</loc></url>
-<url><loc>https://recelleclore.co.kr/reviews/</loc></url>
-<url><loc>https://recelleclore.co.kr/shop/</loc></url>
-<url><loc>https://recelleclore.co.kr/shop/ampoule-1box/</loc></url>
-<url><loc>https://recelleclore.co.kr/shop/ampoule-2box/</loc></url>
-<url><loc>https://recelleclore.co.kr/shop/ampoule-3box/</loc></url>
-<url><loc>https://recelleclore.co.kr/technology/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://recelleclore.co.kr/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/about/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/b2b-supply/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/best/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/contact/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/faq/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://recelleclore.co.kr/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://recelleclore.co.kr/faq/en/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://recelleclore.co.kr/faq/zh/"/><xhtml:link rel="alternate" hreflang="ja" href="https://recelleclore.co.kr/faq/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://recelleclore.co.kr/faq/"/></url>
+<url><loc>https://recelleclore.co.kr/faq/en/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://recelleclore.co.kr/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://recelleclore.co.kr/faq/en/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://recelleclore.co.kr/faq/zh/"/><xhtml:link rel="alternate" hreflang="ja" href="https://recelleclore.co.kr/faq/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://recelleclore.co.kr/faq/"/></url>
+<url><loc>https://recelleclore.co.kr/faq/zh/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://recelleclore.co.kr/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://recelleclore.co.kr/faq/en/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://recelleclore.co.kr/faq/zh/"/><xhtml:link rel="alternate" hreflang="ja" href="https://recelleclore.co.kr/faq/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://recelleclore.co.kr/faq/"/></url>
+<url><loc>https://recelleclore.co.kr/faq/ja/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://recelleclore.co.kr/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://recelleclore.co.kr/faq/en/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://recelleclore.co.kr/faq/zh/"/><xhtml:link rel="alternate" hreflang="ja" href="https://recelleclore.co.kr/faq/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://recelleclore.co.kr/faq/"/></url>
+<url><loc>https://recelleclore.co.kr/group-buy/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/lab/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/reviews/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/shop/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/shop/ampoule-1box/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/shop/ampoule-2box/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/shop/ampoule-3box/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://recelleclore.co.kr/technology/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
