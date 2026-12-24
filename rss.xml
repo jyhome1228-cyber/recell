@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>RECELL LAB | 리셀에클로</title>
+    <link>https://recelleclore.co.kr/lab/</link>
+    <description>리셀에클로 리셀랩의 피부과학·더마 스킨케어 콘텐츠 소개 및 업데이트</description>
+    <language>ko</language>
+    <atom:link href="https://recelleclore.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>피부가 회복되는 4가지 조건</title>
+      <link>https://recelleclore.co.kr/lab/#lab-01</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-01</guid>
+      <description>진정 · 장벽 · 재생 · 보습, 피부 회복을 위한 핵심 조건</description>
+    </item>
+    <item>
+      <title>Ncs-CLRX는 의료기기 원료로도 사용됩니다</title>
+      <link>https://recelleclore.co.kr/lab/#lab-02</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-02</guid>
+      <description>생체적합성과 항균 작용을 바탕으로 한 기능성 소재</description>
+    </item>
+    <item>
+      <title>민감성 피부를 위한 3-STEP 진정 루틴</title>
+      <link>https://recelleclore.co.kr/lab/#lab-03</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-03</guid>
+      <description>단계는 줄이고, 피부 상태에 맞는 간결한 루틴</description>
+    </item>
+    <item>
+      <title>앰플은 언제 바르면 가장 효과적일까?</title>
+      <link>https://recelleclore.co.kr/lab/#lab-04</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-04</guid>
+      <description>피부 컨디션과 회복 리듬에 맞는 사용 타이밍 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>시술 후 24시간, 어떤 제품을 써야 할까?</title>
+      <link>https://recelleclore.co.kr/lab/#lab-05</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-05</guid>
+      <description>시술 후 민감해진 피부를 위한 애프터케어 이야기 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>Ncs-CLRX + PDRN 조합의 시너지</title>
+      <link>https://recelleclore.co.kr/lab/#lab-06</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-06</guid>
+      <description>치유 · 재생 · 보호로 이어지는 피부과학적 접근 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>Ncs-CLRX는 어떻게 세균을 막고, 피부를 지키는가</title>
+      <link>https://recelleclore.co.kr/lab/#lab-07</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-07</guid>
+      <description>양전하 키토산과 피부 표면 보호 메커니즘 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>항염 vs 항균, 피부는 언제 어떻게 싸우는가</title>
+      <link>https://recelleclore.co.kr/lab/#lab-08</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-08</guid>
+      <description>염증성 피부 트러블과 진정 메커니즘 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>피부 장벽의 무너짐, 그 후 벌어지는 일들</title>
+      <link>https://recelleclore.co.kr/lab/#lab-09</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-09</guid>
+      <description>피부 장벽의 역할과 회복 환경 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>PDRN: 연어 DNA가 피부에 주는 과학적 선물</title>
+      <link>https://recelleclore.co.kr/lab/#lab-10</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-10</guid>
+      <description>재생과 세포 회복을 이끄는 성분 이야기 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>Ncs-CLRX 기술이 바꾼 피부과학의 흐름</title>
+      <link>https://recelleclore.co.kr/lab/#lab-11</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-11</guid>
+      <description>Water-Soluble Ncs-CLRX 핵심 기술과 특허 소개 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+    <item>
+      <title>리셀에클로는 왜 ‘회복’에 집중하는가</title>
+      <link>https://recelleclore.co.kr/lab/#lab-12</link>
+      <guid isPermaLink="true">https://recelleclore.co.kr/lab/#lab-12</guid>
+      <description>브랜드 철학과 시술 후 홈케어의 배경 · 상세 콘텐츠 이전 준비 중</description>
+    </item>
+  </channel>
+</rss>
